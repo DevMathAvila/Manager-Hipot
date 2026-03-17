@@ -1,0 +1,21 @@
+RELATORIO DIARIO DE HIPOTS
+Data: 2026-03-17
+Gerado em: 17/03/2026, 09:32:25
+
+Tempo por equipamento:
+- Hipot 1: 00:00:00
+- Hipot 2: 00:00:00
+- Hipot 3: 00:00:00
+- Hipot 4: 00:00:00
+- Hipot 5: 00:00:00
+- Hipot 6: 00:00:00
+- Hipot 7: 00:00:00
+- Hipot 8: 00:00:00
+- Hipot 9: 00:00:00
+- Hipot 10: 00:00:00
+- Hipot Celula Hibrida: 00:00:00
+
+Tempo total de manutencao preventiva: 00:00:00
+Tempo total geral do dia: 00:00:00
+
+Modo de geracao: Manual

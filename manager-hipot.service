@@ -1,0 +1,14 @@
+[Unit]
+Description=Manager Hipot Service
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/fstation/Workspace/Manager-Hipot
+ExecStart=/usr/bin/env node /home/fstation/Workspace/Manager-Hipot/server.js
+Restart=always
+RestartSec=3
+Environment=NODE_ENV=production
+
+[Install]
+WantedBy=multi-user.target
